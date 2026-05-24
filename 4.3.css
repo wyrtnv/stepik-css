@@ -1,0 +1,48 @@
+body {
+    max-width: 70%;
+    margin: auto;
+    background-color: #FFFFFF;
+}
+
+h1, h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 1.5em;
+}
+
+h1{
+    font-size: 32px;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+.header_title {
+    text-align: center;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+figcaption {
+    font-style: italic;
+}
+
+figure {
+    float: right;
+    margin-top: 5px, 0 0 20px;
+    max-width: 250px;
+}
+
+figure, img {
+    width: 100%;
+    clear: right;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-family: Roboto, Poppins, Arial, Helvetica, sans-serif;
+}

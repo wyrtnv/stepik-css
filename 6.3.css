@@ -1,0 +1,45 @@
+body {
+    background: #ddd;
+    display: flex;
+    flex-wrap: wrap;
+    font-family: sans-serif;
+  }
+  
+  .block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    margin: 16px;
+    background: #fff;
+    font-size: 32px;
+  }
+  
+  .html-color {
+     background: LemonChiffon;
+  }
+  
+  .hex-color {
+     background: #3ee5c9;
+  }
+  
+  .rgb-color {
+     background: rgb(190, 66, 73);
+  }
+  
+  .rgba-color {
+     background: rgba(190, 66, 73, 0.5); 
+  }
+  
+  .hsl-color {
+     background: hsl(119, 49%, 50%);
+  }
+  
+  .hsla-color {
+     background: hsl(119, 49%, 50%, 0.5); 
+  }
+  
+  .image {
+     background: url(https://upload.wikimedia.org/wikipedia/commons/7/77/Lemon_Chiffon_Cake.jpg) center/cover;
+  }

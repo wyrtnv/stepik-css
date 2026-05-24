@@ -1,0 +1,21 @@
+p {
+    color: red;
+}
+
+h1 {
+    color: blue;
+ }
+
+.card {
+    color: fuchsia;
+    background: #333; 
+}
+
+#button-go-to-top {
+    color: aqua;
+    text-decoration: underline; 
+}
+
+[data-my-custom-attribute="my-custom-value"] {
+    color: red;
+}
